@@ -6,6 +6,7 @@ Data_structure_via_pandas.ipynb
 
 II. Basic Python Operations: 
 Descriptive_Statistics.ipynb
+01_Numbers.ipynb
 
 
 
