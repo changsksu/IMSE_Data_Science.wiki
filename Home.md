@@ -1,1 +1,2 @@
 Welcome to the IMSE_Data_Science wiki!
+Read_data_from_local_file_and_create_np_array.ipynb 
